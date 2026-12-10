@@ -295,7 +295,12 @@
     ],
     "gender": "She/her",
     "status": "unavailable",
-    "contacts": [],
+    "contacts": [
+      {
+        "platform": "VRChat",
+        "username": "WillowWulf"
+      }
+    ],
     "links": [],
     "verified": true,
     "featured": true,
@@ -314,7 +319,7 @@
     "portfolio": [],
     "extraBio": [],
     "bottomSections": [],
-    "updatedAt": "2026-12-10T00:47:05.355Z",
+    "updatedAt": "2026-12-10T07:18:57.500Z",
     "availability": {
       "timezone": "Europe/London",
       "days": [
